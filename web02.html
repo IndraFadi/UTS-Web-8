@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Universitas Widya Gama</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="web02.css">
+       
+    
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="floating-shape shape1"></div>
+        <div class="floating-shape shape2"></div>
+        <div class="floating-shape shape3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-graduation-cap me-2"></i>
+                UWG
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#program">Program</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timeline">Jadwal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fees">Biaya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Galeri</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content" data-aos="fade-right">
+                    <div class="hero-badge">🚀 Penerimaan 2025</div>
+                    <h1>FAKULTAS SAINS DAN TEKNOLOGI INFORMASI</h1>
+                    <p>Wujudkan masa depan digitalmu di kampus inovasi</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#" class="btn-glass" onclick="showRegistrationModal()">
+                            <i class="fas fa-rocket me-2"></i>Daftar Sekarang
+                        </a>
+                        <a href="#" class="btn-glass" onclick="downloadBrochure()">
+                            <i class="fas fa-download me-2"></i>Unduh Brosur
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass p-4">
+                        <img src="https://volunoid.com/wp-content/uploads/2023/10/Fasilitas-Kampus-Modern-Membentuk-Pengalaman-Mahasiswa-yang-Unggul.webp" alt="Campus" class="img-fluid rounded-3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-number" data-count="2500">0</div>
+                    <div class="stat-label">Mahasiswa Aktif</div>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-number" data-count="95">0</div>
+                    <div class="stat-label">% Tingkat Kelulusan</div>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-number" data-count="87">0</div>
+                    <div class="stat-label">Perusahaan Mitra</div>
+                </div>
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-number" data-count="90">0</div>
+                    <div class="stat-label">Kuota Gelombang 2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section id="program" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold text-white">Program Unggulan</h2>
+                <p class="lead text-white-50">Pembelajaran inovatif untuk masa depan digital</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="bento-item large" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bento-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4 class="text-white mb-3">AI & Machine Learning</h4>
+                    <p class="text-white-50">Pelajari teknologi AI terkini dengan kurikulum yang selalu update sesuai industri</p>
+                    <div class="mt-3">
+                        <span class="badge bg-primary me-2">Python</span>
+                        <span class="badge bg-primary me-2">TensorFlow</span>
+                        <span class="badge bg-primary">Deep Learning</span>
+                    </div>
+                </div>
+                
+                <div class="bento-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bento-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h5 class="text-white mb-3">Cloud Computing</h5>
+                    <p class="text-white-50">Master AWS, Azure, dan Google Cloud Platform</p>
+                </div>
+                
+                <div class="bento-item tall" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bento-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h5 class="text-white mb-3">Cybersecurity</h5>
+                    <p class="text-white-50">Ahli dalam keamanan jaringan dan ethical hacking</p>
+                    <div class="mt-4">
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar bg-gradient" role="progressbar" style="width: 85%; background: linear-gradient(90deg, var(--primary), var(--secondary));"></div>
+                        </div>
+                        <small class="text-white-50">85% Alumni Berkarir di Cybersecurity</small>
+                    </div>
+                </div>
+                
+                <div class="bento-item wide" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bento-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h5 class="text-white mb-3">Mobile Development</h5>
+                    <p class="text-white-50">Buat aplikasi iOS dan Android dengan React Native & Flutter</p>
+                </div>
+                
+                <div class="bento-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="bento-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h5 class="text-white mb-3">Big Data</h5>
+                    <p class="text-white-50">Analisis data dengan Hadoop dan Spark</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold text-white">Timeline Pendaftaran</h2>
+                <p class="lead text-white-50">Gelombang 2 - 2025 Ganjil</p>
+            </div>
+            
+            <div class="timeline-modern">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item-modern" data-aos="fade-right">
+                    <div class="timeline-content-modern">
+                        <div class="glass p-4">
+                            <h5 class="text-white">Pembukaan Pendaftaran</h5>
+                            <p class="text-white-50 mb-2">3 Mei 2025</p>
+                            <p class="text-white-75">Mulai mendaftar secara online melalui portal resmi</p>
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item-modern" data-aos="fade-left">
+                    <div class="timeline-content-modern">
+                        <div class="glass p-4">
+                            <h5 class="text-white">Tutup Pendaftaran</h5>
+                            <p class="text-white-50 mb-2">18 Oktober 2025</p>
+                            <p class="text-white-75">Batas akhir pengumpulan berkas</p>
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item-modern" data-aos="fade-right">
+                    <div class="timeline-content-modern">
+                        <div class="glass p-4">
+                            <h5 class="text-white">Tes Seleksi</h5>
+                            <p class="text-white-50 mb-2">20 Oktober 2025</p>
+                            <p class="text-white-75">Tes tertulis dan wawancara</p>
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                
+                <div class="timeline-item-modern" data-aos="fade-left">
+                    <div class="timeline-content-modern">
+                        <div class="glass p-4">
+                            <h5 class="text-white">Pengumuman</h5>
+                            <p class="text-white-50 mb-2">25 Oktober 2025</p>
+                            <p class="text-white-75">Pengumuman hasil seleksi</p>
+                        </div>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fee Section -->
+    <section id="fees" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold text-white">Investasi Pendidikan</h2>
+                <p class="lead text-white-50">Biaya transparan untuk masa depan cerah</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="fee-card">
+                        <h4 class="text-white mb-4">Registrasi & PKMB</h4>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-white-50">Biaya Pendaftaran</span>
+                                <span class="text-white fw-bold">Rp 350.000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-white-50">Registrasi</span>
+                                <span class="text-white fw-bold">Rp 2.500.000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-white-50">PKMB</span>
+                                <span class="text-white fw-bold">Rp 1.000.000</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="text-white-50">Jas Almamater</span>
+                                <span class="text-white fw-bold">Rp 350.000</span>
+                            </div>
+                        </div>
+                        <hr class="border-white-25">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="text-white fw-bold">Total</span>
+                            <span class="fee-amount">Rp 4.200.000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="fee-card">
+                        <h4 class="text-white mb-4">DPP per Semester</h4>
+                        <div class="text-center py-4">
+                            <div class="fee-amount mb-3">Rp 5.500.000</div>
+                            <p class="text-white-50">8 Semester x Rp 5.500.000</p>
+                            <div class="badge bg-success mt-2 px-3 py-2">
+                                <i class="fas fa-check-circle me-2"></i>Bisa Diangsur
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <small class="text-white-50">
+                                <i class="fas fa-info-circle me-2"></i>
+                                Total Biaya: Rp 44.000.000
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold text-white">Life at Campus</h2>
+                <p class="lead text-white-50">Fasilitas dan aktivitas kampus</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="100" onclick="openGalleryModal(1)">
+                    <img src="https://i.pinimg.com/originals/44/f4/ed/44f4edf2b314355af00dcc272567185b.jpg" alt="Lab">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Lab Komputer</h5>
+                        <p class="text-white-75 small">24/7 Access</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="200" onclick="openGalleryModal(2)">
+                    <img src="https://www.indovisual.co.id/wp-content/uploads/2024/12/Modern-Smart-Classroom-yang-Lengkap-dan-Tetap-Multifungsi-1024x585.jpeg" alt="Class">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Smart Classroom</h5>
+                        <p class="text-white-75 small">Interactive Learning</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="300" onclick="openGalleryModal(3)">
+                    <img src="https://cdn.elearningindustry.com/wp-content/uploads/2013/11/what-is-the-new-role-of-a-school-library-in-the-digital-age.jpg" alt="Library">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Digital Library</h5>
+                        <p class="text-white-75 small">10k+ E-Books</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="400" onclick="openGalleryModal(4)">
+                    <img src="https://images.sifted.eu/wp-content/uploads/2025/01/07095014/117.-Sifted-Summit-02.10.24-www.harbinson.uk_-scaled.jpg?w=2048&h=1366&q=75&fit=crop&auto=compress,format" alt="Event">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Tech Events</h5>
+                        <p class="text-white-75 small">Workshop</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="500" onclick="openGalleryModal(5)">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2023/8/335122442/GI/HG/ER/19508713/synthetic-basketball-court.jpeg" alt="Sport">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Sport Center</h5>
+                        <p class="text-white-75 small">Basket</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="600" onclick="openGalleryModal(6)">
+                    <img src="https://www.itb.ac.id/files/dokumentasi/1655449452-Arnavala-1.jpeg" alt="Student">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Student Life</h5>
+                        <p class="text-white-75 small">Gallery Art</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="600" onclick="openGalleryModal(7)">
+                    <img src="https://images.adsttc.com/media/images/64dd/809a/8177/ff0b/98b9/f50b/newsletter/mayora-head-office-canteen-lex-and-architects_1.jpg?1692238024" alt="Student">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Cafetaria</h5>
+                        <p class="text-white-75 small">Food</p>
+                    </div>
+                </div>
+                <div class="gallery-item-modern" data-aos="zoom-in" data-aos-delay="600" onclick="openGalleryModal(8)">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAftcaalcnQm5iFcJpaZYHrd92IOrGLaH1IA&s" alt="Student">
+                    <div class="gallery-overlay-modern">
+                        <h5 class="text-white">Dorm Room</h5>
+                        <p class="text-white-75 small">Comfort Room</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold text-white">Alumni Stories</h2>
+                <p class="lead text-white-50">Inspirasi dari mereka yang telah sukses</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card-modern">
+                        <p class="text-white-75 mb-4">"Program studi ini memberikan fondasi yang kuat untuk karir saya di Silicon Valley. Kurikulum yang relevan dan dosen yang expert!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://picsum.photos/seed/alum1/50/50.jpg" alt="Alumni" class="rounded-circle me-3">
+                            <div>
+                                <h6 class="text-white mb-0">Sarah Johnson</h6>
+                                <small class="text-white-50">Software Engineer at Google</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card-modern">
+                        <p class="text-white-75 mb-4">"Magang di perusahaan partner kampus membantu saya dapatkan pengalaman langsung. Langsung kerja setelah lulus!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://picsum.photos/seed/alum2/50/50.jpg" alt="Alumni" class="rounded-circle me-3">
+                            <div>
+                                <h6 class="text-white mb-0">Rizki Pratama</h6>
+                                <small class="text-white-50">Data Scientist at Tokopedia</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card-modern">
+                        <p class="text-white-75 mb-4">"Komunitas tech yang aktif dan kompetisi rutin membantu saya develop softskill. Best decision ever!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://picsum.photos/seed/alum3/50/50.jpg" alt="Alumni" class="rounded-circle me-3">
+                            <div>
+                                <h6 class="text-white mb-0">Maya Putri</h6>
+                                <small class="text-white-50">CTO at Startup Indonesia</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="glass p-5 text-center" data-aos="zoom-in">
+                <h2 class="display-4 fw-bold text-white mb-4">Ready to Join?</h2>
+                <p class="lead text-white-75 mb-4">Bergabung dengan 30 calon mahasiswa berbakat di Gelombang 2</p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <button class="btn-glass btn-lg" onclick="showRegistrationModal()">
+                        <i class="fas fa-rocket me-2"></i>Daftar Sekarang
+                    </button>
+                    <a href="https://siakad.widyagama.ac.id" class="btn-glass btn-lg" target="_blank">
+                        <i class="fas fa-external-link-alt me-2"></i>Portal Pendaftaran
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="text-white mb-3">Universitas Widya Gama</h4>
+                    <p class="text-white-50">Let's Join the Innovation Campus</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white-50"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white-50"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white-50"><i class="fab fa-youtube fa-lg"></i></a>
+                        <a href="#" class="text-white-50"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-white mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Programs</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Admission</a></li>
+                        <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-white mb-3">Contact Info</h5>
+                    <p class="text-white-50">
+                        <i class="fas fa-map-marker-alt me-2"></i>Jl. Taman Agung No. 21, Malang<br>
+                        <i class="fas fa-phone me-2"></i>(0341) 551975<br>
+                        <i class="fas fa-envelope me-2"></i>info@widyagama.ac.id
+                    </p>
+                </div>
+            </div>
+            <hr class="border-white-25 my-4">
+            <div class="text-center text-white-50">
+                <p>&copy; 2025 Universitas Widya Gama. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Registration Modal -->
+    <div class="modal fade" id="registrationModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Registration Form</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="regForm">
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50">Full Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50">Email</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50">Phone</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-white-50">Program</label>
+                                <select class="form-select" required>
+                                    <option value="">Select Program</option>
+                                    <option>Teknik Informatika</option>
+                                    <option>Sistem Informasi</option>
+                                    <option>Teknik Komputer</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-white-50">Message</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="submitForm()">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body text-center py-5">
+                    <div class="mb-3">
+                        <i class="fas fa-check-circle text-success" style="font-size: 4rem;"></i>
+                    </div>
+                    <h4 class="text-white">Registration Successful!</h4>
+                    <p class="text-white-50">We'll contact you soon.</p>
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="web02.js"></script>
+</body>
+</html>
